@@ -1,0 +1,15 @@
+- name: "Coca Cola"
+  price: 2.00
+  quantity: 10
+- name: "Sprite"
+  price: 2.50
+  quantity: 10
+- name: "Fanta"
+  price: 2.25
+  quantity: 10
+- name: "Orange Juice"
+  price: 3.00
+  quantity: 10
+- name: "Water"
+  price: 3.25
+  quantity: 0
